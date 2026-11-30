@@ -1,0 +1,6 @@
+[
+  { "name": "Learn", "number": "01", "description": "Where curiosity becomes understanding.", "image": "/assets/computer-lab-05.jpg", "href": "/academics.html", "label": "Explore learning" },
+  { "name": "Discover", "number": "02", "description": "A place to ask, explore and grow.", "image": "/assets/school-building.jpg", "href": "/facilities.html", "label": "Explore our campus" },
+  { "name": "Create", "number": "03", "description": "A little imagination can light up a world.", "image": "/assets/annual-function-04.jpg", "href": "/galleries.html", "label": "Explore school life" },
+  { "name": "Belong", "number": "04", "description": "The brightest journeys are shared.", "image": "/assets/new-session-03.jpg", "href": "/our-school.html", "label": "Discover our story" }
+]
